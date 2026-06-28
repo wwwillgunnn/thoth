@@ -3,6 +3,7 @@
 > Your compliance copilot for policies, controls and risk.
 
 ## Preview
+<img width="1683" height="975" alt="image" src="https://github.com/user-attachments/assets/635277c1-968a-400f-a07a-299bb123bda4" />
 
 ## What the project is
 
